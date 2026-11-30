@@ -19,6 +19,8 @@ brew install nasm bochs
 ---
 ## Основные ссылки с информацией
 1. Создание x86 загрузчика
-https://www.joe-bergeron.com/posts/Writing%20a%20Tiny%20x86%20Bootloader/
+`https://www.joe-bergeron.com/posts/Writing%20a%20Tiny%20x86%20Bootloader/`
 2. Общий репозиторий build-your-own-x (раздел создания OS)
-https://github.com/codecrafters-io/build-your-own-x#build-your-own-operating-system
+`https://github.com/codecrafters-io/build-your-own-x#build-your-own-operating-system`
+3. Туториал по написанию ОС на Rust под архитектуру x64_86
+`https://os.phil-opp.com/ru/`
