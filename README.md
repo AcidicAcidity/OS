@@ -26,6 +26,8 @@ brew install nasm bochs
 `https://os.phil-opp.com/ru/`
 4. Документация Rust - Rust Book
 `https://doc.rust-lang.org/book/`
+5. Создание интерпретаторов
+`https://craftinginterpreters.com/contents.html`
 # Что надо собрать сейчас для понимания и начала
 Собрать регистровую машину 
 
