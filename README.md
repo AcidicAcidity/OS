@@ -24,3 +24,11 @@ brew install nasm bochs
 `https://github.com/codecrafters-io/build-your-own-x#build-your-own-operating-system`
 3. Туториал по написанию ОС на Rust под архитектуру x64_86
 `https://os.phil-opp.com/ru/`
+
+
+
+
+
+# Что надо собрать сейчас для понимания и начала
+Собрать регистровую машину 
+
